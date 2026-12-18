@@ -1,5 +1,5 @@
 {% set name = "qpsolvers" %}
-{% set version = "4.13.0" %}
+{% set version = "4.14.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/qpsolvers-{{ version }}.tar.gz
-  sha256: e86c4c16bf7c16fdbb8e6c0e4050bc1bfef72a25755211be66a492ac4c939a1c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/qpsolvers-{{ version }}.tar.gz
+  sha256: f51c40867b6f3366b2076a102f65253f1a57ffbbf11c70ff73361b3608dde03d
 
 build:
   number: 0
